@@ -1,0 +1,21 @@
+Here I mention all libraries which I installed in this project
+1)fastapi
+2)uvicorn
+3)pydantic
+4)requests(this library is used to fetch data from external weather api)
+5)python-dorenv
+6)sqlalchemy
+7)typing
+
+These are the imports required for our project:
+1)import FastAPI,HTTPException
+2)import requests
+3)import os
+4)import String,Integer,Column,Float,DateTime
+5)import datetime
+6)import declarative_base
+7)import BaseModel
+8)import List
+
+To fetch weather data:
+.) I created an account on openweathermap and used their api to get weather data
